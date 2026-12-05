@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoveFlix — Watch together</title>
+<style>
+:root{color-scheme:dark;--bg:#100d18;--panel:#1c1727;--pink:#ff5c9a;--muted:#b9afc7;--line:#352b43}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#46213d 0,transparent 34%),var(--bg);color:#fff;font:16px/1.5 system-ui,Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;border-bottom:1px solid var(--line)}
+.logo{font-size:25px;font-weight:800;letter-spacing:.3px}.logo span{color:var(--pink)}
+nav{display:flex;gap:20px;color:var(--muted);font-size:14px}
+main{max-width:1100px;margin:auto;padding:42px 22px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.eyebrow{color:#ff9abb;font-weight:700;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:14px 0}
+h1 em{font-style:normal;color:var(--pink)}
+p{color:var(--muted);max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+button{border:0;border-radius:12px;padding:13px 18px;font-weight:750;cursor:pointer}
+.primary{background:linear-gradient(110deg,#ff5c9a,#b65cff);color:white}
+.secondary{background:#292135;color:white;border:1px solid #4b3d5b}
+.couple{min-height:300px;border-radius:24px;background:linear-gradient(145deg,#522545,#21182e 58%,#11101b);display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #65405e}
+.couple:before,.couple:after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}
+.couple:before{width:220px;height:220px;background:#ff6eaa33;top:-65px;right:-45px}
+.couple:after{width:180px;height:180px;background:#a66aff33;bottom:-70px;left:-35px}
+.figures{font-size:90px;z-index:1;filter:drop-shadow(0 12px 18px #0008)}
+.couple small{position:absolute;bottom:22px;color:#ffe4ef;z-index:1;letter-spacing:1px}
+.section-title{margin:44px 0 16px;font-size:23px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:17px}
+.tile b{display:block;margin:8px 0}.tile p{font-size:14px;margin:0}
+.tile .emoji{font-size:27px}
+.notice{margin-top:24px;padding:14px 16px;background:#211a2c;border:1px solid var(--line);border-radius:13px;color:#d8cddd;font-size:13px}
+footer{text-align:center;padding:30px;color:#8f849b;font-size:13px}
+@media(max-width:720px){header{padding:16px 20px}nav{display:none}main{padding-top:28px}.hero{grid-template-columns:1fr}.couple{min-height:230px}.figures{font-size:72px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo">Love<span>Flix</span> ♥</div><nav><span>Home</span><span>Watch Together</span><span>Friends</span></nav><button class="secondary" onclick="alert('Login & Signup will be connected in the next development step.')">Login / Sign up</button></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">TWO HEARTS · ONE SCREEN</div><h1>Movies are better <em>together.</em></h1><p>உங்களுக்கு பிடித்த வீடியோவைத் தேர்வு செய்து, நண்பர் அல்லது காதலியுடன் ஒரே நேரத்தில் பார்த்து chat செய்யுங்கள்.</p><div class="actions"><button class="primary" onclick="alert('Room creation will be connected to the backend next.')">♥ Create a Room</button><button class="secondary" onclick="alert('Room joining will be connected to the backend next.')">Join with Link</button></div></div>
+<div class="couple"><div class="figures">🧑🏻‍🤝‍🧑🏻</div><small>YOUR PRIVATE MOVIE DATE</small></div>
+</section>
+<h2 class="section-title">LoveFlix-ல் என்ன செய்யலாம்?</h2>
+<section class="grid">
+<div class="tile"><div class="emoji">🎬</div><b>Watch Together</b><p>ஒரே வீடியோவை இருவரும் sync செய்து பார்க்கும் வசதி.</p></div>
+<div class="tile"><div class="emoji">💬</div><b>Live Chat</b><p>படம் பார்க்கும்போதே message அனுப்பலாம்.</p></div>
+<div class="tile"><div class="emoji">👫</div><b>Friends & Rooms</b><p>Username மூலம் நண்பரைச் சேர்க்கலாம் அல்லது room link பகிரலாம்.</p></div>
+</section>
+<div class="notice">குறிப்பு: இது LoveFlix-ன் முதல் வடிவமைப்பு மாதிரி. Email login, பாதுகாப்பான video upload/storage, உண்மையான live chat மற்றும் synced playback ஆகியவற்றுக்கு backend மற்றும் hosting இணைக்கப்பட வேண்டும். திரைப்படங்களைப் பகிர upload செய்பவரிடம் தேவையான உரிமை இருக்க வேண்டும்.</div>
+</main><footer>Made for movie nights ♥ · LoveFlix</footer>
+</body></html>
